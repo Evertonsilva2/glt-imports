@@ -34,11 +34,12 @@ document.addEventListener('DOMContentLoaded', () => {
   adaptCategory();
 
   function filteredProducts() {
+    const categoryOrder = { Camisas: 0, Chuteiras: 1, 'Tênis': 2, Luxo: 3, 'Acessórios': 4 };
     return PRODUTOS.filter(product => controls.every(control => {
       if (!control.value) return true;
       const value = product[control.dataset.filter];
       return Array.isArray(value) ? value.includes(control.value) : value === control.value;
-    }));
+    })).sort((a, b) => (categoryOrder[a.categoria] ?? 99) - (categoryOrder[b.categoria] ?? 99));
   }
 
   function draw() {

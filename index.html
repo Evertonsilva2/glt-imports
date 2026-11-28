@@ -109,7 +109,7 @@
   <script src="js/produto-luxo-importado.js?v=luxo-fotos6"></script>
   <script src="js/marcas.js"></script>
   <script src="js/precos.js"></script>
-  <script src="js/produtos-luxo-novos.js?v=20260821"></script><script src="js/app-final.js?v=3"></script>
+  <script src="js/produtos-luxo-novos.js?v=20260821"></script><script src="js/app-final.js?v=4"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const clubs = [
@@ -134,8 +134,8 @@
       clubTrack.innerHTML = `<div class="club-set">${clubItems}</div><div class="club-set" aria-hidden="true">${clubItems}</div>`;
 
       const cats = [
-        ['Chuteiras', 'Performance para quem decide o jogo.', 'assets/images/chuteiras/soccer9999/chuteiras-internacionais/208233870/foto-01.jpeg'],
         ['Camisas', 'Ícones que carregam histórias.', 'assets/images/camisas/selecoes-2026/brasil/238506652/foto-02.png'],
+        ['Chuteiras', 'Performance para quem decide o jogo.', 'assets/images/chuteiras/soccer9999/chuteiras-internacionais/208233870/foto-01.jpeg'],
         ['Tênis', 'Do estádio para as ruas.', 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85'],
         ['Luxo', 'Moda masculina de alto padrão.', 'assets/images/luxo/1061-1062-local/1062-3.jpg'],
         ['Acessórios', 'Bonés e óculos para completar o visual.', 'https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=1000&q=85']
@@ -151,11 +151,11 @@
       const colecao = [
         escolher(p => p.id === 1101),
         escolher(p => p.id === 1210),
-        escolher(p => p.categoria === 'Chuteiras' && p.fonte === 'Soccer9999' && !/Predator Elite Tongue FG/i.test(p.nome)),
         escolher(p => p.id === 361),
         escolher(p => p.categoria === 'Tênis' && p.fonte === 'Funny1'),
         escolher(p => p.categoria === 'Tênis' && p.fonte === 'Funny1'),
         escolher(p => p.categoria === 'Camisas' && (p.clube === 'Flamengo' || /Flamengo/i.test(p.nome))),
+        escolher(p => p.categoria === 'Chuteiras' && p.fonte === 'Soccer9999' && !/Predator Elite Tongue FG/i.test(p.nome)),
         escolher(p => p.id === 1173)
       ].filter(Boolean);
       collectionGrid.innerHTML = colecao.map(GLT.card).join('');
