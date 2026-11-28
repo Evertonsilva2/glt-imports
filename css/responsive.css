@@ -27,3 +27,4 @@
   .footer{padding-top:55px}
 }
 @media(max-width:720px){.actions{gap:2px}.actions .icon-btn{width:34px;height:34px;flex-basis:34px;transform:none!important}.actions .ui-icon{width:19px;height:19px}.cart-head{padding:22px}.cart-items{padding:10px 20px}.cart-footer{padding:18px 20px 22px}}
+@media(max-width:720px){.page-hero{min-height:0;padding:14px 5vw 13px;display:block}.page-hero .kicker{margin-bottom:7px}.page-hero h1{font-size:42px;white-space:normal}.page-hero p{margin:5px 0 0;font-size:11px}.card-cart{min-height:36px}.card-cart span{font-size:7px}}
