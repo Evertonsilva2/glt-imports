@@ -17,10 +17,10 @@
 .product-foot{margin-top:auto;padding-top:18px}
 
 /* Catálogo: coloca os produtos em evidência e evita cortes nas imagens. */
-.page-hero{min-height:96px;padding:14px 4vw 12px;background:radial-gradient(circle at 82% 12%,#7a2900 0,transparent 34%),#080808;display:grid;grid-template-columns:max-content max-content minmax(0,1fr);align-items:end;column-gap:28px}
-.page-hero .kicker{display:block;margin:0 0 9px;white-space:nowrap}
-.page-hero h1{display:block;font-size:clamp(40px,3.5vw,54px);margin:0;white-space:nowrap}
-.page-hero p{display:block;margin:0 0 7px;min-width:0}
+.page-hero{min-height:112px;padding:14px 4vw 12px;background:radial-gradient(circle at 82% 12%,#7a2900 0,transparent 34%),#080808;display:grid;grid-template-columns:max-content minmax(0,1fr);grid-template-rows:auto auto;align-items:end;column-gap:32px}
+.page-hero .kicker{grid-column:1;grid-row:1;display:block;align-self:end;margin:0 0 6px;white-space:nowrap}
+.page-hero h1{grid-column:1;grid-row:2;display:block;font-size:clamp(40px,3.5vw,54px);margin:0;white-space:nowrap}
+.page-hero p{grid-column:2;grid-row:2;display:block;margin:0 0 7px;min-width:0}
 .catalog-layout{padding-top:12px}
 .catalog-layout .results-head{margin-bottom:12px}
 .catalog-layout .product-card{background:#101010;border:1px solid #1d1d1d;border-bottom-color:#333}
