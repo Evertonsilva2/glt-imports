@@ -15,3 +15,13 @@
 .product-card{display:flex;flex-direction:column}
 .product-info{display:flex;flex:1;flex-direction:column}
 .product-foot{margin-top:auto;padding-top:18px}
+
+/* Catálogo: coloca os produtos em evidência e evita cortes nas imagens. */
+.page-hero{padding:58px 4vw 38px;background:radial-gradient(circle at 82% 12%,#7a2900 0,transparent 34%),#080808}
+.page-hero h1{font-size:clamp(54px,6vw,88px)}
+.page-hero p{margin-bottom:0}
+.catalog-layout{padding-top:34px}
+.catalog-layout .product-card{background:#101010;border:1px solid #1d1d1d;border-bottom-color:#333}
+.catalog-layout .product-media{background:linear-gradient(145deg,#242424,#151515)}
+.catalog-layout .product-media img{object-fit:contain;padding:8px;filter:saturate(.95)}
+.catalog-layout .product-card:hover{background:#171412;border-color:#ff5a0066}
