@@ -6,9 +6,11 @@
 
 /* Compacta o ritmo vertical no celular para evitar grandes vazios entre blocos. */
 @media(max-width:720px){
-  .page-hero{padding:26px 5vw 20px}
-  .page-hero h1{font-size:52px;margin:6px 0 8px}
-  .catalog-layout{padding-top:18px}
+  .page-hero{padding:16px 5vw 12px}
+  .page-hero h1{display:block;font-size:46px;margin:4px 0 5px}
+  .page-hero p{display:block;margin:0;font-size:11px}
+  .catalog-layout{padding-top:12px}
+  .catalog-layout .product-media{aspect-ratio:1/1}
   .section{padding:52px 0}
   .section-title{margin-bottom:24px}
   .game{gap:16px}
